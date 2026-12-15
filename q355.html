@@ -1,0 +1,86 @@
+<!-- Write a script to create two sections having table column enter random data
+in table that data should have font size in rem unit. Shrink the width of table
+to observe the responsive behaviour of all tables should be display vertically
+on sm device, compulsory using classes of tables. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container mt-4">
+    <section class="mb-5">
+   <div class="table-responsive-sm">
+    <table class="table table-bordered table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>Ai & Ds</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>Computer</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Amit</td>
+                <td>It</td>
+                <td>75</td>
+            </tr>
+        </tbody>
+    </table>
+   </div>
+</section>
+<section class="mb-5">
+    <div class="table-responsive-sm">
+        <table class="table table-bordered table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Employee Id</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>201</td>
+                    <td>John</td>
+                    <td>HR</td>
+                    <td>50000</td>
+                </tr>
+                <tr>
+                    <td>202</td>
+                    <td>Jane</td>
+                    <td>IT</td>
+                    <td>60000</td>
+                </tr>
+                <tr>
+                    <td>203</td>
+                    <td>Mike</td>
+                    <td>Finance</td>
+                    <td>55000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</div>
+</body>
+</html>

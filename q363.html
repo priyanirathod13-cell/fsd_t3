@@ -1,0 +1,47 @@
+<!-- Write html/css script using bootstrap to create three sections using div tag
+first section as heading and second section as its description and third section
+has respective links to search that image. Show responsive web page
+concepts. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container mt-3">
+        <div class="bg-primary text-white text-center p-3 mb-3">
+            <h1>Bootstrap Introduction</h1>
+        </div>
+        <div class="bg-success fst-italics p-3 mb-3">
+            <p>the description of responsive webpages</p>
+        </div>
+        <div class="bg-secondary text-white p-3 mb-3">
+               <div class="col-lg-4 col-md-6 col-12 mb-3">
+                <a href="https://www.google.com/search?tbm=isch&q=responsive+web+design"
+                   target="_blank" class="btn btn-primary">
+                    Responsive Web Design
+                </a>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12 mb-3">
+                <a href="https://www.google.com/search?tbm=isch&q=bootstrap+grid+system"
+                   target="_blank" class="btn btn-success">
+                    Bootstrap Grid System
+                </a>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12 mb-3">
+                <a href="https://www.google.com/search?tbm=isch&q=mobile+friendly+website"
+                   target="_blank" class="btn btn-warning">
+                    Mobile Friendly Website
+                </a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

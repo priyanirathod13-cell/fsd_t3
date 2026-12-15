@@ -1,0 +1,34 @@
+<!-- write a bootstrap-5 code to create simple form labels that float over your
+input fields. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container mt-3">
+        <h2 class="text-center text-primary mb-4">
+            Registration Form
+        </h2>
+        <form>
+            <div class="form floating mb-3">
+                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                <label for="name">Name</label>
+            </div>
+            <div class="form floating mb-3">
+                <input type="email" class="form-control" id="mail" placeholder="Enter your email">
+                <label for="mail">Email</label>
+            </div>
+            <div class="form floating mb-3">
+                <input type="password" class="form-control" id="pass" placeholder="Enter your password">
+                <label for="pass">Password</label>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Register</button>
+        </form>
+    </div>
+</body>
+</html>

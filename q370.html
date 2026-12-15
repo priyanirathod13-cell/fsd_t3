@@ -1,0 +1,47 @@
+<!-- Write an HTML script using bootstrap to design a page of essay having three
+titles by showing only titles initially. Script should enable a render to open a
+particular essay by viewing and clicking its title and close it by clicking it
+again.if render opens any other title then previous title should disappear. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+     <div class="accordion" id="essayAccordion">
+        <div class="accordion-item">
+            <button class="accordion-button-collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#essay1">Essay1:Importance of Education</button>
+            <div id="essay1" class="accordion-collapse collapse" data-bs-parent="#essayAccordion">
+                <div class="accordion-body">
+                    <p>Education is the process of acquiring knowledge, skills, values, and attitudes that enable individuals to develop their potential and contribute to society. It plays a crucial role in personal growth, social development, and economic progress. Education empowers individuals to think critically, make informed decisions, and pursue their goals. It also promotes equality, social cohesion, and cultural understanding. In today's rapidly changing world, education is essential for adapting to new technologies, addressing global challenges, and fostering innovation. Therefore, investing in quality education is vital for building a prosperous and sustainable future.</p>
+                </div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button-collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#essay2">Essay2:Environmental Protection</button>
+            <div id="essay2" class="accordion-collapse collapse" data-bs-parent="#essayAccordion">
+                <div class="accordion-body">
+                    <p>Environmental protection is the practice of safeguarding the natural environment from harmful human activities and ensuring its sustainability for future generations. It involves conserving natural resources, reducing pollution, and promoting eco-friendly practices. Protecting the environment is crucial for maintaining biodiversity, mitigating climate change, and ensuring clean air and water. Individuals, communities, and governments play a vital role in implementing policies and initiatives that promote environmental conservation. By adopting sustainable lifestyles, supporting renewable energy, and raising awareness about environmental issues, we can collectively contribute to a healthier planet.</p>
+                </div>
+            </div>
+        </div>
+         <div class="accordion-item">
+            <button class="accordion-button-collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#essay3">Essay3:Technology and Society</button>
+            <div id="essay3" class="accordion-collapse collapse" data-bs-parent="#essayAccordion">
+                <div class="accordion-body">
+                    Technology has become an important part of
+                    modern life. It makes communication easier
+                    and helps us in education, healthcare and
+                    business. Computers, smartphones and the
+                    internet have changed the way people work
+                    and learn. Technology saves time and improves
+                    our daily lives.
+                </div>
+            </div>
+        </div>
+     </div>
+</body>
+</html>

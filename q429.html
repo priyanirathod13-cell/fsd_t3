@@ -1,0 +1,55 @@
+<div class="container mt-5 text-center">
+
+    <h2>Shopping Cart</h2>
+
+    <button class="btn btn-primary"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#cart">
+        Add to Cart
+    </button>
+
+</div>
+
+<!-- Offcanvas -->
+<div class="offcanvas offcanvas-end" id="cart">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title">My Cart</h5>
+        <button type="button" class="btn-close"
+                data-bs-dismiss="offcanvas"></button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p>Product has been added to your cart successfully.</p>
+
+        <p>Would you like to proceed to checkout?</p>
+
+        <button class="btn btn-success"
+                data-bs-toggle="modal"
+                data-bs-target="#checkoutModal">
+            Checkout
+        </button>
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="checkoutModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-body">
+                Are you sure you want to proceed with the checkout?
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>

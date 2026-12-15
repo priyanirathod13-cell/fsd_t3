@@ -1,0 +1,62 @@
+<!-- Create a responsive webpage using Bootstrap 5 that includes a navigation bar
+and a carousel. The navigation bar should include a brand name(image not
+mandatory), a collapsible menu, and only 3 links for "Home," "About," and
+"Contact." The menu should collapse into a toggle button on smaller screens.
+Below the navigation bar, implement a carousel with 2 slides only, each
+containing an image and a caption. The carousel should automatically cycle
+through the slides. (No need to create any buttons) Write the complete
+HTML structure required to achieve this layout, ensuring proper use of
+Bootstrap 5 classes and attributes only. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid mt-3">
+            <a class="navbar-brand" href="#">My Website</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon">
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">About</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link active" href="#">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="6.jpg" class="d-block w-100" alt="Slide 1"> 
+            </div>
+            <div class="carousel-caption">
+                <p>Explore the beauty of nature</p>
+            </div>
+        </div>
+    </div>
+    <div id="carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="1.jpg" class="d-block w-100" alt="Slide 2"> 
+            </div>
+            <div class="carousel-caption">
+                <p>Discover the wonders of the world</p>
+            </div>
+        </div>
+</body>
+</html>
